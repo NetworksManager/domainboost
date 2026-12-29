@@ -1,0 +1,49 @@
+{
+  "name": "domainboost",
+  "private": true,
+  "version": "0.1.0",
+  "description": "DomainBoost: find a domain, hold to pay in BSTY, and it is yours. No account, the key stays in your browser.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:demo": "node scripts/dev.mjs demo",
+    "build": "tsc --noEmit && vite build && node scripts/build-server.mjs",
+    "start": "node dist-server/index.mjs",
+    "start:demo": "node dist-server/index.mjs --demo",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "domainbox:check": "tsx server/check.ts",
+    "orders": "tsx server/orders-cli.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@noble/curves": "^2.5.2",
+    "@noble/hashes": "^2.5.1",
+    "@scure/base": "^2.5.1",
+    "@scure/bip32": "^2.5.0",
+    "@scure/btc-signer": "^2.5.0",
+    "fast-xml-parser": "^5.12.2",
+    "lucide-react": "^1.96.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vitest": "^3.2.7"
+  }
+}
